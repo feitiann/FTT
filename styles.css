@@ -1,0 +1,40 @@
+/* 全局样式 */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:"Inter","Helvetica Neue",Arial,sans-serif; line-height:1.6; background:#f9f9f9; color:#333; }
+h1,h2,h3 { font-weight:600; margin-bottom:1rem; }
+a { text-decoration:none; color:#0073e6; }
+a:hover { text-decoration:underline; }
+ul { list-style:none; padding:0; }
+.container { max-width:1000px; margin:auto; padding:2rem; }
+
+/* 导航栏 */
+.nav { background:#fff; padding:1rem 2rem; display:flex; justify-content:flex-end; align-items:center; border-bottom:1px solid #eee; position:sticky; top:0; z-index:1000; }
+.nav a,.nav button { margin-left:1.5rem; font-size:1rem; color:#333; background:none; border:none; cursor:pointer; }
+.nav a:hover,.nav button:hover { color:#0073e6; }
+
+/* Hero */
+.hero { background:linear-gradient(135deg,#0073e6,#00b4d8); color:#fff; padding:5rem 2rem; text-align:center; }
+.hero h1 { font-size:2.5rem; margin-bottom:1rem; }
+.hero p { font-size:1.2rem; margin-bottom:1.5rem; }
+.accent { color:#ffe066; }
+
+/* Section */
+.section { padding:4rem 2rem; background:#fff; }
+.section.alt { background:#f0f4f8; }
+
+/* 卡片 */
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:2rem; }
+.card { background:#fff; padding:2rem; border-radius:8px; box-shadow:0 4px 6px rgba(0,0,0,0.05); transition:transform .2s ease; }
+.card:hover { transform:translateY(-5px); }
+
+/* 列表 */
+ul li { margin-bottom:.5rem; }
+
+/* 联系方式 */
+#contact ul li { margin-bottom:.8rem; }
+
+/* 响应式 */
+@media(max-width:768px){
+  .hero h1{font-size:2rem;}
+  .container{padding:1rem;}
+}
